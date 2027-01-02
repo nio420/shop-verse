@@ -159,15 +159,11 @@ Product Details
 
 Cart Page
 
-📖 Author
+## Author
 
-Naimul Islam Omit
+**Naimul Islam Omit**, Full Stack Developer
 
-Email: naimulislamomit2022@gmail.com
-
-GitHub: https://github.com/nio420
-
-Portfolio: https://nio420.github.io/Portfolio/
+[Portfolio](https://naimulislamomit.com) | [LinkedIn](https://www.linkedin.com/in/md-naimul-islam-omit-b521011a1/) | [Email](mailto:naimulislamomit548@gmail.com)
 
 💡 License
 
